@@ -53,6 +53,20 @@ h3 { font-size:110%; }
 .dated-list li::before { position:absolute; top:50%; left:1px; width:6px; height:6px; background:#1a1a1a; content:""; transform:translateY(-50%); }
 .dated-list time { flex:0 0 92px; color:#555; font-weight:600; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .dated-list span { min-width:0; flex:1 1 auto; }
+.experience-entry {
+  display:grid;
+  grid-template-columns:68px minmax(0,1fr);
+  align-items:center;
+  gap:16px;
+  margin:.7em 0 .8em;
+}
+.experience-logo { display:block; width:100%; height:auto; }
+.experience-heading { display:flex; flex-wrap:wrap; justify-content:space-between; gap:0 12px; }
+.experience-heading time { color:#555; white-space:nowrap; font-variant-numeric:tabular-nums; }
+@media (max-width: 480px) {
+  .experience-entry { grid-template-columns:46px minmax(0,1fr); align-items:start; gap:12px; }
+  .experience-logo { margin-top:4px; }
+}
 
 .publication-controls { display:flex; gap:8px; margin:2px 0 9px; overflow-x:auto; }
 .pub-button { padding:8px 16px; color:#666; border:0; border-radius:20px; background:#f0f0f0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; font-size:14px; font-weight:500; cursor:pointer; transition:background .2s ease,box-shadow .2s ease,transform .2s ease; }
