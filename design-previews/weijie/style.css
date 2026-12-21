@@ -36,7 +36,7 @@ h3 { font-size:110%; }
 
 .profile { width:100%; border-collapse:collapse; }
 .profile > tbody > tr > td:first-child { padding-top:8px; padding-right:32px; }
-.profile-photo { display:block; width:185px; height:248px; object-fit:cover; object-position:center top; }
+.profile-photo { display:block; width:185px; height:248px; object-fit:cover; object-position:41% top; }
 .name { margin:0 0 16px; padding:0; border:0; font-size:180%; }
 .profile-title { margin:0 0 8px; padding:0; border:0; font-size:110%; line-height:1.4; }
 .meta { margin-bottom:0; line-height:1.6; }
