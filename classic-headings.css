@@ -1,0 +1,13 @@
+/* The original serif headings can be paired with either name treatment. */
+.anchor-section>h2:lang(en),.publication-heading h2:lang(en) {
+  font:700 25px/1.48 var(--profile-font);
+  letter-spacing:0;
+}
+.direction dt:lang(en) {font:italic 400 17px/1.48 var(--profile-font)}
+@media(max-width:780px){
+  .direction dt:lang(en) {font-size:15px}
+}
+@media(max-width:640px){
+  .anchor-section>h2:lang(en),.publication-heading h2:lang(en) {font-size:21px}
+  .direction dt:lang(en) {font-size:17px}
+}

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Changyi Li</title>
+  <rect width="64" height="64" rx="14" fill="#171717"/>
+  <path fill="#faf9f6" d="M6 13h22v3l-6 1v30h6c4 0 6-3 8-10h3l-1 14H6v-3l6-1V17l-6-1zM41 25l12-2v24l5 1v3H40v-3l5-1V29l-4-1z"/>
+  <circle fill="#faf9f6" cx="48.5" cy="15.5" r="5.5"/>
+</svg>

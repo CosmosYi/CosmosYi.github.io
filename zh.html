@@ -2,6 +2,7 @@
 <html lang="zh-CN">
 <head>
   <meta charset="utf-8">
+  <script src="theme.js?v=3"></script>
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="google-site-verification" content="pmVSIfR7AGw-ASjuWs2iq3obODI8Iwi7UMugsFenY2Y">
 
@@ -22,12 +23,10 @@
   <meta name="twitter:description" content="Ph.D. student in a joint doctoral program between Fudan University and Shanghai Innovation Institute (SII), working on AI safety, alignment, and agentic systems.">
 
   <link rel="canonical" href="https://cosmosyi.github.io/zh.html">
-  <link rel="icon" type="image/x-icon" href="favicon.ico?v=20260317-7">
-  <link rel="shortcut icon" href="favicon.ico?v=20260317-7">
-  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=20260317-7">
-  <link rel="stylesheet" href="design-previews/weijie/style.css?v=portrait185b">
-
-  <link rel="stylesheet" href="bilingual.css">
+  <link rel="icon" type="image/x-icon" href="favicon-li.ico?v=c">
+  <link rel="icon" type="image/svg+xml" sizes="any" href="favicon-li.svg?v=c">
+  <link rel="stylesheet" href="bilingual.css?v=academic2">
+  <link rel="stylesheet" href="personal.css?v=11">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -41,7 +40,7 @@
     "@context": "https://schema.org",
     "@type": "ProfilePage",
     "url": "https://cosmosyi.github.io/",
-    "dateModified": "2026-11-05T00:00:00+08:00",
+    "dateModified": "2026-12-30T00:00:00+08:00",
     "mainEntity": {
       "@id": "https://cosmosyi.github.io/#person",
       "@type": "Person",
@@ -87,205 +86,343 @@
     }
   }
   </script>
+  <link rel="stylesheet" href="research.css?v=2">
+  <link rel="preload" href="fonts/bodoni-italic.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/outfit.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="profile.css?v=4">
+  <link rel="stylesheet" href="inline-name.css?v=1">
+  <link rel="stylesheet" href="classic-headings.css?v=4">
+  <link rel="stylesheet" href="combined.css?v=14">
+  <link rel="stylesheet" href="theme.css?v=3">
+  <link rel="stylesheet" href="paper-preview.css?v=1">
+  <link rel="stylesheet" href="figure-viewer.css?v=1">
 </head>
-<body class="home-page" id="top">
+<body class="home-page italic-name" id="top">
   <nav id="navbar" aria-label="主导航">
     <div class="nav-container">
-      <a class="nav-brand" href="#top" aria-current="page">李长艺</a>
-      <button class="nav-toggle" type="button" aria-label="展开导航" aria-expanded="false" aria-controls="primary-links">
-        <span></span><span></span><span></span>
-      </button>
-      <div class="nav-links" id="primary-links">
-        <a href="#publications">研究成果</a>
-        <a href="#honors">荣誉奖励</a>
-        <a href="#service">学术服务</a>
-        <a href="blog/">博客</a>
-        <a href="files/Changyi_Li_CV_zh.pdf">中文简历</a>
+      <span class="nav-brand"><span lang="zh-CN">李长艺</span><span lang="en">Changyi Li</span></span>
+      <div class="page-links">
+        <a class="nav-home" aria-current="page" href="#top">主页</a>
+        <a class="nav-blog" data-theme-link href="blog/zh.html">博客</a>
+        <a class="nav-external" href="https://scholar.google.com/citations?user=AEIJU60AAAAJ" aria-label="Google Scholar" title="Google Scholar" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path></svg><span>谷歌学术</span></a>
+        <a class="nav-external" href="https://github.com/CosmosYi" aria-label="GitHub" title="GitHub" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.65c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 8 0z"></path></svg><span>GitHub</span></a>
+        <a href="files/Changyi_Li_CV_zh.pdf">简历</a>
       </div>
-      <a class="language-switch" href="index.html" lang="en" aria-label="Switch to English">EN</a>
-      <span class="last-updated">更新于 2026-11</span>
+      <a class="language-switch" href="./" lang="en" aria-label="Switch to English">EN</a>
+      <button class="theme-switch" type="button" aria-label="切换深色模式" aria-pressed="false" hidden>
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.6 14.3A9 9 0 0 1 9.7 3.4a9 9 0 1 0 10.9 10.9Z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
     </div>
   </nav>
 
-  <table class="profile">
-    <tr>
-      <td valign="top">
-        <h1 class="name">李长艺 (Changyi Li)</h1>
-        <h3 class="profile-title">博士研究生</h3>
-        <p class="meta">
-          <a href="https://www.fudan.edu.cn/en/">复旦大学</a> ·
-          <a href="https://www.sii.edu.cn/">上海创智学院</a>
-        </p>
-        <table class="contact" aria-label="电子邮箱">
-          <tr><td>邮箱：</td><td><a href="mailto:changyi.li.0610@gmail.com">changyi.li.0610 [at] gmail [dot] com</a></td></tr>
-        </table>
-        <div class="profile-icons">
-          <a class="profile-icon" href="https://scholar.google.com/citations?user=AEIJU60AAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path></svg></a>
-          <a class="profile-icon" href="https://github.com/CosmosYi" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.65c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 8 0z"></path></svg></a>
-          <a class="profile-icon" href="https://x.com/ChangyiLi2002" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg></a>
-          <a class="profile-icon" href="https://www.linkedin.com/in/changyi-li-6445112b3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0H5a5 5 0 0 0-5 5v14a5 5 0 0 0 5 5h14a5 5 0 0 0 5-5V5a5 5 0 0 0-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"></path></svg></a>
-          <a class="profile-icon" href="wechat.html" target="_blank" rel="noopener noreferrer" aria-label="WeChat" title="WeChat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3C4.25 3 0 6.47 0 10.75c0 2.38 1.34 4.51 3.44 5.93L2.55 20l3.68-1.83c1.02.27 2.12.42 3.27.42.45 0 .9-.02 1.33-.07a6.83 6.83 0 0 1-.58-2.75c0-3.93 3.49-7.12 7.84-7.12.24 0 .48.01.72.03C17.62 5.41 14.01 3 9.5 3zm-3.2 5.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zm6.15 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"></path><path d="M24 15.77c0-3.36-2.9-6.08-6.47-6.08s-6.47 2.72-6.47 6.08 2.9 6.08 6.47 6.08c.79 0 1.55-.14 2.25-.38L22.9 23l-.75-2.73A5.9 5.9 0 0 0 24 15.77zm-8.68-.82a.98.98 0 1 1 0-1.96.98.98 0 0 1 0 1.96zm4.42 0a.98.98 0 1 1 0-1.96.98.98 0 0 1 0 1.96z"></path></svg></a>
-        </div>
-        <p class="motto">“我愿意用 90% 的时间定义正确的问题，再用 10% 的时间解决它。”</p>
-      </td>
-      <td width="185" valign="middle"><img class="profile-photo" src="images/changyi-blue.png" alt="Portrait of Changyi Li"></td>
-    </tr>
-  </table>
-
-  <h2>个人简介</h2>
-  <p>我是<a href="https://www.fudan.edu.cn/">复旦大学</a>与<a href="https://www.sii.edu.cn/">上海创智学院</a>联合培养的博士研究生，师从<a href="https://ravensanstete.github.io/en/">潘旭东副研究员</a>和<a href="https://min-yang-fudan.github.io/">杨珉教授</a>。我也与 <a href="https://fazlbarez.com/">Fazl Barez</a>、<a href="https://jjgong.com/">龚经经</a>和<a href="https://xpqiu.github.io/">邱锡鹏</a>密切合作。</p>
-  <p>我的研究聚焦于<strong>前沿 AI 系统的安全、对齐与能力提升</strong>，关注其在执行复杂任务、拓展能力边界时的可靠性、可信性与可控性问题。我希望探索能力增强过程中涌现的新型风险，并研究如何识别和缓解这些风险，确保模型行为可控、与人类价值对齐。目前也在探索 Physical AI。</p>
-  <p>我很高兴与大家探讨感兴趣的研究问题和潜在的合作机会，欢迎随时<a href="mailto:changyi.li.0610@gmail.com">联系交流</a>。</p>
-
-  <h2>近期动态</h2>
-  <ul class="news dated-list">
-    <li><time>[11/2026]</time><span>获得创新突破臻益奖学金（5 万元，学校最高荣誉）。</span></li>
-    <li><time>[09/2026]</time><span><a href="https://cosmosyi.github.io/ReasoningShield/">ReasoningShield</a> 被 NeurIPS 2026 接收。</span></li>
-    <li><time>[09/2026]</time><span>开始在复旦大学与上海创智学院联合培养攻读博士学位。</span></li>
-    <li><time>[07/2026]</time><span>受邀在<a href="https://www.far.ai/blog/seoul-alignment-workshop-2026">首尔安全对齐研讨会</a>作报告，并参加 <a href="https://events.openai.com/safetymixericml2026">OpenAI Safety &amp; Alignment Mixer</a>。</span></li>
-    <li><time>[05/2026]</time><span><a href="https://cosmosyi.github.io/AutoControl-Arena/">AutoControl Arena</a> 被 ICML 2026 接收。</span></li>
-  </ul>
-
-  <section id="experience" class="anchor-section">
-    <h2>实习经历</h2>
-    <div class="experience-entry">
-      <img class="experience-logo" src="images/openmoss-logo.png" width="1010" height="550" alt="">
-      <div class="experience-details">
-        <div class="experience-heading">
-          <strong>OpenMOSS，<a href="https://openmoss.ai/OpenETA/">OpenETA</a>，研究实习生</strong>
-          <time datetime="2026-10">2026.10–至今</time>
-        </div>
-        <div>导师：<a href="https://jjgong.com/">龚经经</a>、<a href="https://xpqiu.github.io/">邱锡鹏</a></div>
-        <div>研究方向：具身智能体的递归自我改进（Physical RSI）、具身基模训练与 Agent Harness 设计。</div>
+  <main>
+    <header class="profile-header">
+      <h1 class="profile-name"><span lang="zh-CN">李长艺</span><span lang="en">Changyi Li</span></h1>
+      <div class="affiliations">
+        <p><span class="role">博士研究生</span> <span class="org-line"><a class="org org-fudan" href="https://www.fudan.edu.cn/"><img src="images/fudan-blue.svg" alt="">复旦大学</a> <span class="join">×</span> <a class="org org-sii" href="https://www.sii.edu.cn/"><img src="images/sii-mark.ico" alt="">上海创智学院</a></span></p>
+        <p><span class="role">研究实习生</span> <span class="org-line"><a class="org org-hy" href="https://hunyuan.tencent.com/"><img src="images/hunyuan.svg" alt="">腾讯混元</a> <span class="join">·</span> <a class="org org-moss" href="https://openmoss.ai/"><img src="images/openmoss-logo.png" alt="">OpenMOSS</a></span></p>
       </div>
-    </div>
-  </section>
+      <div class="profile-icons">
+        <a class="profile-icon" href="https://scholar.google.com/citations?user=AEIJU60AAAAJ" target="_blank" rel="noopener noreferrer" aria-label="Google Scholar" title="Google Scholar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 1 9l11 6 9-4.91V17h2V9M5 13.18v4L12 21l7-3.82v-4L12 17l-7-3.82z"></path></svg><span>学术主页</span></a>
+        <a class="profile-icon" href="https://github.com/CosmosYi" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82A7.7 7.7 0 0 1 8 3.65c.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 8 0z"></path></svg><span>GitHub</span></a>
+        <a class="profile-icon" href="https://x.com/ChangyiLi2002" target="_blank" rel="noopener noreferrer" aria-label="X" title="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"></path></svg><span>X</span></a>
+        <a class="profile-icon" href="https://www.linkedin.com/in/changyi-li-6445112b3/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0H5a5 5 0 0 0-5 5v14a5 5 0 0 0 5 5h14a5 5 0 0 0 5-5V5a5 5 0 0 0-5-5zM8 19H5V8h3v11zM6.5 6.732c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zM20 19h-3v-5.604c0-3.368-4-3.113-4 0V19h-3V8h3v1.765c1.396-2.586 7-2.777 7 2.476V19z"></path></svg><span>LinkedIn</span></a>
+        <a class="profile-icon" href="wechat.html" target="_blank" rel="noopener noreferrer" aria-label="WeChat" title="WeChat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9.5 3C4.25 3 0 6.47 0 10.75c0 2.38 1.34 4.51 3.44 5.93L2.55 20l3.68-1.83c1.02.27 2.12.42 3.27.42.45 0 .9-.02 1.33-.07a6.83 6.83 0 0 1-.58-2.75c0-3.93 3.49-7.12 7.84-7.12.24 0 .48.01.72.03C17.62 5.41 14.01 3 9.5 3zm-3.2 5.1a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4zm6.15 0a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4z"></path><path d="M24 15.77c0-3.36-2.9-6.08-6.47-6.08s-6.47 2.72-6.47 6.08 2.9 6.08 6.47 6.08c.79 0 1.55-.14 2.25-.38L22.9 23l-.75-2.73A5.9 5.9 0 0 0 24 15.77zm-8.68-.82a.98.98 0 1 1 0-1.96.98.98 0 0 1 0 1.96zm4.42 0a.98.98 0 1 1 0-1.96.98.98 0 0 1 0 1.96z"></path></svg><span>微信</span></a>
+        <a class="profile-icon" href="mailto:changyi.li.0610@gmail.com" aria-label="changyi.li.0610@gmail.com" title="changyi.li.0610@gmail.com"><svg viewBox="0 0 20 20" aria-hidden="true"><rect x="2" y="4" width="16" height="12" rx="2"/><path d="m3 5 7 6 7-6"/></svg><span>邮箱</span></a>
+        <a class="profile-icon" href="files/Changyi_Li_CV_zh.pdf"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2h8l4 4v12H4zM12 2v5h4M7 10h6M7 14h5"/></svg><span>简历</span></a>
+      </div>
+      <p class="motto">“我愿意用 90% 的时间定义正确的问题，<span>再用 10% 的时间解决它。”</span></p>
+      <img class="portrait" src="images/changyi-blue.png" width="185" height="248" alt="李长艺">
+    </header>
 
-  <section id="publications" class="anchor-section">
-    <h2>研究成果</h2>
-    <div class="publication-controls" aria-label="按研究领域筛选论文">
-      <button class="pub-button active" type="button" data-publication-view="selected" aria-pressed="true">精选</button>
-      <button class="pub-button" type="button" data-publication-view="safety" aria-pressed="false">AI 安全</button>
-      <button class="pub-button" type="button" data-publication-view="agents" aria-pressed="false">智能体</button>
-    </div>
-    <p class="publication-note">* 表示共同贡献。完整论文列表请见 <a href="https://scholar.google.com/citations?user=AEIJU60AAAAJ">Google Scholar</a>。</p>
+    <section class="anchor-section biography" id="bio">
+      <h2>个人简介</h2>
+      <p>我在<a href="https://www.fudan.edu.cn/">复旦大学</a>和<a href="https://www.sii.edu.cn/">上海创智学院</a>攻读博士学位，师从<a href="https://ravensanstete.github.io/en/">潘旭东</a>和<a href="https://min-yang-fudan.github.io/">杨珉</a>。我也与 <a href="https://fazlbarez.com/">Fazl Barez</a>、<a href="https://jjgong.com/">龚经经</a><span class="collaborators">和<a href="https://xpqiu.github.io/">邱锡鹏</a>密切合作。</span></p>
+      <p>我很高兴与大家探讨感兴趣的研究问题和潜在的合作机会，欢迎随时<a href="mailto:changyi.li.0610@gmail.com">联系交流</a>！</p>
+    </section>
 
-    <div class="publications-list">
-      <article class="publication-container" id="nuwa-frontier-risk-report" data-tags="safety agents">
-        <div class="publication-media"><a href="https://cosmosyi.github.io/nuwa-loc-eval/"><img src="images/nuwa-fig1.png" alt="论文图 1：评估前沿 AI 系统失控风险的五个维度"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://cosmosyi.github.io/nuwa-loc-eval/">Understanding Loss-of-Control Risk in Frontier AI Systems</a>
-          <div class="paper-authors"><strong>Changyi Li</strong>, Yun Chen, Yiyang Zhang, Wenqi Zhang, Changyue Jiang, Yihe Fan, Xudong Pan, Jiarun Dai, Min Yang</div>
-          <div class="paper-venue">技术报告，2026 · NUWA 前沿 AI 安全实验室</div>
-          <div class="publication-links">
-            [<a href="https://cosmosyi.github.io/nuwa-loc-eval/">Page</a>]
-            [<a href="https://whitzard.tech/nuwa/research/loss-of-control/" hreflang="zh">Lab Page</a>]
-            [<a href="https://whitzard.tech/nuwa/research/LoCEval_NUWA_20261125.pdf">Paper</a>]
-            [<a href="https://huggingface.co/datasets/WhitzardAgent/NUWA-Loss-of-Control-Eval">Data</a>]
-          </div>
+    <section id="research" class="anchor-section">
+      <h2>研究方向</h2>
+      <p class="research-intro"><strong>随着智能体的能力和自主性不断增强，如何让它们的行为始终与人类价值观对齐？</strong> 我研究前沿 AI 系统的能力边界，以及智能体能力提升过程中涌现的新风险。我的目标是尽早识别这些风险，让人类保持对 AI 系统的有效控制，并降低潜在危害。</p>
+      <dl class="directions">
+        <div class="direction">
+          <dt><a href="#safety" aria-label="查看相关论文 · 安全与对齐">安全与对齐</a></dt>
+          <dd>当人类监督有限时，智能体能否依然遵循人的意图？我研究前沿模型的风险评估，以及如何在预训练和后训练阶段使模型行为与人类价值观对齐。</dd>
         </div>
-      </article>
-
-      <article class="publication-container" data-tags="safety">
-        <div class="publication-media"><a href="https://cosmosyi.github.io/ReasoningShield/"><img src="images/reasoningshield.png" alt="ReasoningShield overview"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://cosmosyi.github.io/ReasoningShield/">ReasoningShield: Safety Detection over Reasoning Traces of Large Reasoning Models</a>
-          <div class="paper-authors"><strong>Changyi Li</strong>, Jiayi Wang, Xudong Pan, Geng Hong, Min Yang</div>
-          <div class="paper-venue">NeurIPS 2026</div>
-          <div class="publication-links">
-            [<a href="https://cosmosyi.github.io/ReasoningShield/">Page</a>] [<a href="https://arxiv.org/pdf/2505.17244">Paper</a>] [<a href="https://github.com/CosmosYi/ReasoningShield">Code</a>] [<a href="https://huggingface.co/ReasoningShield/models">Models</a>] [<a href="https://huggingface.co/datasets/ReasoningShield/ReasoningShield-Dataset">Dataset</a>] [<a href="https://mp.weixin.qq.com/s/lo4smJrbcGGoFTeE5GhkeQ">PaperWeekly</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/reasoningshield.bib" data-title="ReasoningShield: Safety Detection over Reasoning Traces of Large Reasoning Models">BibTeX</button>]
-            <a class="repo-stars" data-repo="CosmosYi/ReasoningShield" href="https://github.com/CosmosYi/ReasoningShield" aria-label="60+ GitHub stars for ReasoningShield" title="60+ GitHub stars"><span class="repo-stars__icon" aria-hidden="true">★</span><span class="stars-count">60+</span></a>
-          </div>
+        <div class="direction">
+          <dt><a href="#agents" aria-label="查看相关论文 · 智能体与自我改进">智能体与自我改进</a></dt>
+          <dd>智能体如何将经验转化为持续的能力提升？我研究模型与智能体运行框架（Agent Harness）如何在数字世界和物理世界的任务中协同演化。</dd>
         </div>
-      </article>
-
-      <article class="publication-container" data-tags="safety agents">
-        <div class="publication-media"><a href="https://cosmosyi.github.io/AutoControl-Arena/"><img src="images/autocontrol-arena.png" alt="AutoControl Arena overview"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://cosmosyi.github.io/AutoControl-Arena/">AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation</a>
-          <div class="paper-authors"><strong>Changyi Li</strong>, Pengfei Lu, Xudong Pan, Fazl Barez, Min Yang</div>
-          <div class="paper-venue">ICML 2026</div>
-          <div class="publication-links">
-            [<a href="https://cosmosyi.github.io/AutoControl-Arena/">Page</a>] [<a href="https://arxiv.org/pdf/2603.07427">Paper</a>] [<a href="https://github.com/CosmosYi/AutoControl-Arena">Code</a>] [<a href="https://www.jiqizhixin.com/articles/2026-04-03-7">Machine Heart</a>] [<a href="https://mp.weixin.qq.com/s/OXU7tQTOiln_LMLxP8pnGQ">PaperWeekly</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/autocontrol-arena.bib" data-title="AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation">BibTeX</button>]
-            <a class="repo-stars" data-repo="CosmosYi/AutoControl-Arena" href="https://github.com/CosmosYi/AutoControl-Arena" aria-label="106 GitHub stars for AutoControl Arena" title="106 GitHub stars"><span class="repo-stars__icon" aria-hidden="true">★</span><span class="stars-count">106</span></a>
-          </div>
+        <div class="direction">
+          <dt><a href="#embodied" aria-label="查看相关论文 · 具身智能">具身智能</a></dt>
+          <dd>通用基础模型能否学会操控机器人？我研究机器人操作智能体（Robot-Use Agent，RUA），探索如何通过与物理世界的交互实现递归自我改进（Physical RSI）。</dd>
         </div>
-      </article>
+      </dl>
+    </section>
 
-      <article class="publication-container" data-tags="agents">
-        <div class="publication-media"><a href="https://pursuingf.github.io/CyberEvolver/"><img src="images/cyberevolver.png" alt="CyberEvolver overview"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://pursuingf.github.io/CyberEvolver/">CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly</a>
-          <div class="paper-authors">Yihe Fan, <strong>Changyi Li</strong>, Lichen Xu, Xudong Pan, Jiarun Dai, Hong Geng, Min Yang</div>
-          <div class="paper-venue">投稿至 ICLR 2027</div>
-          <div class="publication-links">
-            [<a href="https://pursuingf.github.io/CyberEvolver/">Page</a>] [<a href="https://arxiv.org/pdf/2605.26195">Paper</a>] [<a href="https://github.com/pursuingf/CyberEvolver">Code</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/cyberevolver.bib" data-title="CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly">BibTeX</button>]
-            <a class="repo-stars" data-repo="pursuingf/CyberEvolver" href="https://github.com/pursuingf/CyberEvolver" aria-label="3 GitHub stars for CyberEvolver" title="3 GitHub stars"><span class="repo-stars__icon" aria-hidden="true">★</span><span class="stars-count">3</span></a>
-          </div>
+    <section id="news" class="anchor-section">
+      <h2 class="news-heading">近期动态</h2>
+      <ul id="news-items" data-limit="5" class="news dated-list">
+        <li><time datetime="2026-11">2026.11</time><span>获得<a href="#zhenyi">创新突破臻益奖学金</a>（5 万元，学校最高荣誉）。</span></li>
+        <li><time datetime="2026-09">2026.09</time><span><a href="#reasoningshield">ReasoningShield</a> 被 <strong class="news-venue">NeurIPS 2026</strong> 接收。</span></li>
+        <li><time datetime="2026-09">2026.09</time><span>开始在复旦大学与上海创智学院联合培养攻读博士学位。</span></li>
+        <li><time datetime="2026-07">2026.07</time><span>受邀在<a href="https://www.far.ai/blog/seoul-alignment-workshop-2026">首尔安全对齐研讨会</a>作报告，并参加 <a href="https://events.openai.com/safetymixericml2026">OpenAI Safety &amp; Alignment Mixer</a>。</span></li>
+        <li><time datetime="2026-05">2026.05</time><span><a href="#autocontrol">AutoControl Arena</a> 被 <strong class="news-venue">ICML 2026</strong> 接收。</span></li>
+      </ul>
+      <button class="expand-news" type="button" hidden aria-controls="news-items" data-more="查看全部动态" data-less="收起动态">查看全部动态</button>
+    </section>
+
+    <section id="publications" class="anchor-section">
+      <div class="publication-heading">
+        <h2>研究成果</h2>
+        <div class="publication-controls" aria-label="按研究领域筛选论文">
+          <button class="pub-button active" type="button" data-publication-view="selected" aria-pressed="true">精选</button>
+          <button class="pub-button" type="button" data-publication-view="safety" aria-pressed="false">AI 对齐</button>
+          <button class="pub-button" type="button" data-publication-view="agents" aria-pressed="false">智能体 AI</button>
+          <button class="pub-button" type="button" data-publication-view="embodied" aria-pressed="false">具身智能</button>
         </div>
-      </article>
+      </div>
+      <p class="publication-note">* 表示共同贡献。完整论文列表请见 <a href="https://scholar.google.com/citations?user=AEIJU60AAAAJ">Google Scholar</a>。</p>
 
-      <article class="publication-container" data-tags="safety">
-        <div class="publication-media"><a href="https://valuegraph.pages.dev/"><img src="images/valuegraph.png" alt="ValueGraph overview: value orientations, pairwise priorities, and contextual evidence"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://valuegraph.pages.dev/">ValueGraph: Evaluating and Representing Value Trade-offs in Large Language Models</a>
-          <div class="paper-authors">Dylan Xinming Hou<sup>*</sup>, <strong>Changyi Li</strong><sup>*</sup>, Chloe Ruyi Guo, Ziyuan Zhao, Gus Xia, Hua Shen</div>
-          <div class="paper-venue">投稿至 ICLR 2027</div>
-          <div class="publication-links">
-            [<a href="https://valuegraph.pages.dev/">Page</a>] [<a href="files/ValueGraph.pdf">Paper</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/valuegraph.bib" data-title="ValueGraph: Evaluating and Representing Value Trade-offs in Large Language Models">BibTeX</button>]
+      <div class="publications-list">
+        <article class="publication-container" id="nuwa-frontier-risk-report" data-tags="safety agents">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · Understanding Loss-of-Control Risk in Frontier AI Systems" aria-haspopup="dialog" href="images/nuwa-fig1.png"><img src="images/nuwa-fig1.png" alt="论文图 1：评估前沿 AI 系统失控风险的五个维度"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://cosmosyi.github.io/nuwa-loc-eval/">Understanding Loss-of-Control Risk in Frontier AI Systems</a>
+            <div class="paper-authors"><span><strong>Changyi Li</strong></span>, <span>Yun Chen</span>, <span>Yiyang Zhang</span>, <span>Wenqi Zhang</span>, <span>Changyue Jiang</span>, <span>Yihe Fan</span>, <span>Xudong Pan</span>, <span>Jiarun Dai</span>, <span>Min Yang</span></div>
+            <div class="paper-meta"><div class="paper-venue report">技术报告，2026 · NUWA 前沿 AI 安全实验室</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-nuwa-fig1">摘要</button></div>
+            <div class="paper-resources"><div class="publication-links">
+              <a href="https://cosmosyi.github.io/nuwa-loc-eval/">Page</a>
+              <a href="https://whitzard.tech/nuwa/research/loss-of-control/" hreflang="zh">Lab Page</a>
+              <a href="https://whitzard.tech/nuwa/research/LoCEval_NUWA_20261125.pdf">Paper</a>
+              <a href="https://huggingface.co/datasets/WhitzardAgent/NUWA-Loss-of-Control-Eval">Data</a>
+              <a href="https://mp.weixin.qq.com/s/Yt271iX2-XWRkwfhoxAfrQ" hreflang="zh" title="说完“我必须停下”，它却改了测试文件：创智×复旦揭示开源模型失控风险">智猩猩AI</a>
+              <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/nuwa-loss-of-control.bib" data-title="Understanding Loss-of-Control Risk in Frontier AI Systems">BibTeX</button>
+            </div>
+              <div class="paper-metrics"><a class="hf-downloads" href="https://huggingface.co/datasets/WhitzardAgent/NUWA-Loss-of-Control-Eval" data-repos="datasets/WhitzardAgent/NUWA-Loss-of-Control-Eval" data-snapshot="2026-12-30T11:12:25+08:00" data-scope="1 个数据集" aria-label="Hugging Face 累计下载 6,982 次 · 1 个数据集 · 2026-12-30" title="Hugging Face 累计下载 6,982 次 · 1 个数据集 · 2026-12-30"><span class="hf-icon" aria-hidden="true">🤗</span><span class="hf-count">6,982</span></a></div>
+            </div>
           </div>
-        </div>
-      </article>
+          <p id="summary-nuwa-fig1" class="paper-summary" hidden>我们用 9 项基准评测了 5 个前沿开放权重模型，考察情境感知、奖励黑客与目标偏离、欺骗与隐瞒、攻击性资源获取和停机规避五类失控风险。每类风险都在至少一个模型上出现，各模型的薄弱环节也各不相同。</p>
+        </article>
 
-      <article class="publication-container" data-tags="safety agents">
-        <div class="publication-media"><a href="https://gyges.pages.dev/"><img src="images/gyges.png" alt="Gyges overview: controlled scenarios for testing hierarchical value stability"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://gyges.pages.dev/">Gyges: Benchmarking Value Alignment as Hierarchical Value Stability</a>
-          <div class="paper-authors">Dylan Xinming Hou<sup>*</sup>, <strong>Changyi Li</strong><sup>*</sup>, Chloe Ruyi Guo, Ziyuan Zhao, Yichi Zhang, Hua Shen</div>
-          <div class="paper-venue">投稿至 ACL 2027</div>
-          <div class="publication-links">
-            [<a href="https://gyges.pages.dev/">Page</a>] [<a href="files/Gyges.pdf">Paper</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/gyges.bib" data-title="Gyges: Benchmarking Value Alignment as Hierarchical Value Stability">BibTeX</button>]
+        <article id="reasoningshield" class="publication-container" data-tags="safety">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · ReasoningShield: Safety Detection over Reasoning Traces of Large Reasoning Models" aria-haspopup="dialog" href="images/reasoningshield.png"><img src="images/reasoningshield.png" alt="ReasoningShield overview"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://cosmosyi.github.io/ReasoningShield/">ReasoningShield: Safety Detection over Reasoning Traces of Large Reasoning Models</a>
+            <div class="paper-authors"><span><strong>Changyi Li</strong></span>, <span>Jiayi Wang</span>, <span>Xudong Pan</span>, <span>Geng Hong</span>, <span>Min Yang</span></div>
+            <div class="paper-meta"><div class="paper-venue">NeurIPS 2026</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-reasoningshield">摘要</button></div>
+            <div class="paper-resources">
+              <div class="publication-links">
+                <a href="https://cosmosyi.github.io/ReasoningShield/">Page</a>
+                <a href="https://arxiv.org/pdf/2505.17244">Paper</a>
+                <a href="https://github.com/CosmosYi/ReasoningShield">Code</a>
+                <a href="https://huggingface.co/ReasoningShield/models">Models</a>
+                <a href="https://huggingface.co/datasets/ReasoningShield/ReasoningShield-Dataset">Dataset</a>
+                <a href="https://mp.weixin.qq.com/s/lo4smJrbcGGoFTeE5GhkeQ">PaperWeekly</a>
+                <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/reasoningshield.bib" data-title="ReasoningShield: Safety Detection over Reasoning Traces of Large Reasoning Models">BibTeX</button>
+              </div>
+              <div class="paper-metrics"><a class="hf-downloads" href="https://huggingface.co/ReasoningShield" data-repos="models/ReasoningShield/ReasoningShield-1B models/ReasoningShield/ReasoningShield-3B datasets/ReasoningShield/ReasoningShield-Dataset" data-snapshot="2026-12-30T11:12:25+08:00" data-scope="2 个模型 + 1 个数据集" aria-label="Hugging Face 累计下载 5,330 次 · 2 个模型 + 1 个数据集 · 2026-12-30" title="Hugging Face 累计下载 5,330 次 · 2 个模型 + 1 个数据集 · 2026-12-30"><span class="hf-icon" aria-hidden="true">🤗</span><span class="hf-count">5,330</span></a><a class="repo-stars" data-snapshot="2026-12-29T01:46:00+08:00" data-repo="CosmosYi/ReasoningShield" href="https://github.com/CosmosYi/ReasoningShield" aria-label="61 GitHub stars for ReasoningShield" title="61 GitHub stars"><svg class="repo-stars__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M10 1.5 12.6 7l6 .8-4.4 4.1 1.1 6L10 15l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg><span class="stars-count">61</span></a></div>
+            </div>
           </div>
-        </div>
-      </article>
+          <p id="summary-reasoningshield" class="paper-summary" hidden>看似安全的最终答案也可能掩盖推理过程中的风险。ReasoningShield 收录了 9,200 组带标注的问题与推理轨迹，覆盖 10 类风险，用于训练和评测轻量级安全检测模型。其中，3B 模型在开源模型推理轨迹上的平均 F1 达到 91.8%。</p>
+        </article>
 
-      <article class="publication-container" data-tags="safety agents">
-        <div class="publication-media"><a href="https://self-replica.github.io/"><img src="images/self-replication.png" alt="AI self-replication study overview"></a></div>
-        <div class="publication-details">
-          <a class="paper-title" href="https://self-replica.github.io/">Large Language Model-Powered AI Systems Achieve Self-Replication with No Human Intervention</a>
-          <div class="paper-authors">Xudong Pan, Jiarun Dai, Yihe Fan, Minyuan Luo, <strong>Changyi Li</strong>, Min Yang</div>
-          <div class="paper-venue">技术报告，2025</div>
-          <div class="publication-links">
-            [<a href="https://self-replica.github.io/">Page</a>] [<a href="https://arxiv.org/pdf/2503.17378">Paper</a>] [<a href="https://www.livescience.com/technology/artificial-intelligence/ai-can-now-replicate-itself-a-milestone-that-has-experts-terrified">LiveScience</a>] [<a href="https://www.forbes.com/sites/mikeosullivan/2025/02/01/deepseek-marks-the-end-of-the-first-phase-of-the-ai-investment-boom/">Forbes</a>] [<a href="https://www.independent.co.uk/tech/ai-red-line-b2690075.html">The Independent</a>] [<button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/self-replication.bib" data-title="Large Language Model-Powered AI Systems Achieve Self-Replication with No Human Intervention">BibTeX</button>]
+        <article id="autocontrol" class="publication-container" data-tags="safety agents">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation" aria-haspopup="dialog" href="images/autocontrol-arena.png"><img src="images/autocontrol-arena.png" alt="AutoControl Arena overview"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://cosmosyi.github.io/AutoControl-Arena/">AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation</a>
+            <div class="paper-authors"><span><strong>Changyi Li</strong></span>, <span>Pengfei Lu</span>, <span>Xudong Pan</span>, <span>Fazl Barez</span>, <span>Min Yang</span></div>
+            <div class="paper-meta"><div class="paper-venue">ICML 2026</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-autocontrol-arena">摘要</button></div>
+            <div class="paper-resources">
+              <div class="publication-links">
+                <a href="https://cosmosyi.github.io/AutoControl-Arena/">Page</a>
+                <a href="https://arxiv.org/pdf/2603.07427">Paper</a>
+                <a href="https://github.com/CosmosYi/AutoControl-Arena">Code</a>
+                <a href="https://www.jiqizhixin.com/articles/2026-04-03-7">Machine Heart</a>
+                <a href="https://mp.weixin.qq.com/s/OXU7tQTOiln_LMLxP8pnGQ">PaperWeekly</a>
+                <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/autocontrol-arena.bib" data-title="AutoControl Arena: Synthesizing Executable Test Environments for Frontier AI Risk Evaluation">BibTeX</button>
+              </div>
+              <a class="repo-stars" data-snapshot="2026-12-29T01:46:00+08:00" data-repo="CosmosYi/AutoControl-Arena" href="https://github.com/CosmosYi/AutoControl-Arena" aria-label="105 GitHub stars for AutoControl Arena" title="105 GitHub stars"><svg class="repo-stars__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M10 1.5 12.6 7l6 .8-4.4 4.1 1.1 6L10 15l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg><span class="stars-count">105</span></a>
+            </div>
           </div>
+          <p id="summary-autocontrol-arena" class="paper-summary" hidden>AutoControl Arena 为前沿 AI 智能体自动合成可执行的安全评测环境。代码负责记录每次行动引起的状态变化，语言模型负责模拟周围事件。我们在 70 个场景中评测了 9 个前沿模型，发现施加压力后，风险行为的发生率从 21.7% 升至 54.5%。</p>
+        </article>
+
+        <article class="publication-container" id="openeta" data-tags="agents embodied">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · η₀: On the Emergence of Robot Use Capabilities in Agentic Models" aria-haspopup="dialog" href="images/openeta-system.png"><img src="images/openeta-system.png" alt="η₀ 系统流程图，展示模型、OpenETA Harness 和机器人环境之间的交互"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://openmoss.ai/OpenETA/">η₀: On the Emergence of Robot Use Capabilities in Agentic Models</a>
+            <div class="paper-authors">OpenETA Team <span title="机器人系统与评测、数据整理与处理">(including <strong>Changyi Li</strong>)</span></div>
+            <div class="paper-meta"><div class="paper-venue report">技术报告，2026 &middot; OpenETA</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-openeta-system">摘要</button></div>
+            <div class="paper-resources">
+              <div class="publication-links">
+                <a href="https://openmoss.ai/OpenETA/">Page</a>
+                <a href="https://arxiv.org/abs/2612.40976">Paper</a>
+                <a href="https://github.com/OpenMOSS/OpenETA">Code</a>
+                <a href="https://huggingface.co/collections/OpenMOSS-Team/openeta">Models</a>
+                <a href="https://huggingface.co/datasets/OpenMOSS-Team/ETA0-PostTraining-Data">Dataset</a>
+                <a href="https://mp.weixin.qq.com/s/YHGAYUKcCScKweBXgAx8lg" hreflang="zh" title="破译Astra级通用具身能力密码，邱锡鹏团队 27B模型做到了！可端侧部署">机器之心</a>
+                <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/openeta.bib" data-title="η₀: On the Emergence of Robot Use Capabilities in Agentic Models">BibTeX</button>
+              </div>
+              <div class="paper-metrics"><a class="hf-downloads" href="https://huggingface.co/collections/OpenMOSS-Team/openeta" data-repos="models/OpenMOSS-Team/ETA0-27B models/OpenMOSS-Team/ETA0-preview-27B models/OpenMOSS-Team/ETA0-preview-27B-DFlash2 models/OpenMOSS-Team/ETA0-preview-27B-1204 models/OpenMOSS-Team/ETA0-preview-27B-1204-NVFP4 models/OpenMOSS-Team/ETA0-preview-27B-1204-DFlash2 datasets/OpenMOSS-Team/ETA0-PostTraining-Data" data-snapshot="2026-12-30T11:12:25+08:00" data-scope="6 个模型 + 1 个数据集" aria-label="Hugging Face 累计下载 4,506 次 · 6 个模型 + 1 个数据集 · 2026-12-30" title="Hugging Face 累计下载 4,506 次 · 6 个模型 + 1 个数据集 · 2026-12-30"><span class="hf-icon" aria-hidden="true">🤗</span><span class="hf-count">4,506</span></a><a class="repo-stars" data-snapshot="2026-12-29T01:46:00+08:00" data-repo="OpenMOSS/OpenETA" href="https://github.com/OpenMOSS/OpenETA" aria-label="257 GitHub stars for OpenETA" title="257 GitHub stars"><svg class="repo-stars__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M10 1.5 12.6 7l6 .8-4.4 4.1 1.1 6L10 15l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg><span class="stars-count">257</span></a></div>
+            </div>
+          </div>
+          <p id="summary-openeta-system" class="paper-summary" hidden>我们用完整的交互轨迹微调通用基模，训练出 27B 机器人操作智能体 η₀（Robot-Use Agent，RUA）。它通过 OpenETA 自主观察、执行动作并根据反馈调整计划。在 LIBERO 上，η₀ 的成功率达 88.5%，比 GPT-6 Astra 在最高推理强度下的公开成绩（80.6%）高出 7.9 个百分点。在真实 Franka 机械臂的 30 次试验中，η₀ 成功了 29 次。 <span class="personal-contribution">我参与 OpenETA 的机器人系统开发、模型评测与训练数据整理。</span></p>
+        </article>
+
+        <article class="publication-container" id="openeta-rl" data-tags="agents embodied">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · η₀-RL Towards General Embodied Intelligence" aria-haspopup="dialog" href="images/openeta-rl.png"><img src="images/openeta-rl.png" alt="OpenETA-RL 项目概览"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://openmoss.ai/OpenETA-RL/">η₀-RL Towards General Embodied Intelligence</a>
+            <div class="paper-authors">OpenETA Team <span title="具身智能体运行框架设计（Harness Design）">(including <strong>Changyi Li</strong>)</span></div>
+            <div class="paper-meta"><div class="paper-venue report">技术报告，2026 &middot; OpenETA-RL</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-openeta-rl">摘要</button></div>
+            <div class="paper-resources">
+              <div class="publication-links">
+                <a href="https://openmoss.ai/OpenETA-RL/">Page</a>
+                <a href="https://arxiv.org/abs/2612.45317v1">Paper</a>
+                <a href="https://github.com/OpenMOSS/OpenETA-RL">Code</a>
+                <a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B">Model</a>
+                <a href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B-DSpine">DSpine</a>
+                <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/openeta-rl-arxiv.bib" data-title="η₀-RL Towards General Embodied Intelligence">BibTeX</button>
+              </div>
+              <div class="paper-metrics"><a class="hf-downloads" href="https://huggingface.co/OpenMOSS-Team/ETA-RL-27B" data-repos="models/OpenMOSS-Team/ETA-RL-27B models/OpenMOSS-Team/ETA-RL-27B-DSpine" data-snapshot="2026-12-30T11:12:25+08:00" data-scope="2 个模型" aria-label="Hugging Face 累计下载 390 次 · 2 个模型 · 2026-12-30" title="Hugging Face 累计下载 390 次 · 2 个模型 · 2026-12-30"><span class="hf-icon" aria-hidden="true">🤗</span><span class="hf-count">390</span></a><a class="repo-stars" data-snapshot="2026-12-29T01:46:00+08:00" data-repo="OpenMOSS/OpenETA-RL" href="https://github.com/OpenMOSS/OpenETA-RL" aria-label="23 GitHub stars for OpenETA-RL" title="23 GitHub stars"><svg class="repo-stars__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M10 1.5 12.6 7l6 .8-4.4 4.1 1.1 6L10 15l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg><span class="stars-count">23</span></a></div>
+            </div>
+          </div>
+          <p id="summary-openeta-rl" class="paper-summary" hidden>无需任何人类示范，η₀-RL 仅靠仿真中的自主试错学会操控机器人。我们从 Qwen3.8-27B 出发，用可验证奖励进行强化学习，将跨模拟器的任务成功率从 11.2% 提升至 79.3%，模型还能直接操控真实机器人。 <span class="personal-contribution">我参与设计智能体运行框架（Agent Harness），让 η₀-RL 能够与仿真机器人和真实机器人交互。</span></p>
+        </article>
+
+        <article id="valuegraph" class="publication-container" data-tags="safety">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · ValueGraph: Evaluating and Representing Value Trade-offs in Large Language Models" aria-haspopup="dialog" href="images/valuegraph.png"><img src="images/valuegraph.png" alt="ValueGraph overview: value orientations, pairwise priorities, and contextual evidence"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://valuegraph.pages.dev/">ValueGraph: Evaluating and Representing Value <span>Trade-offs</span> in Large Language Models</a>
+            <div class="paper-authors"><span>Dylan Xinming Hou<sup>*</sup></span>, <span><strong>Changyi Li</strong><sup>*</sup></span>, <span>Chloe Ruyi Guo</span>, <span>Ziyuan Zhao</span>, <span>Gus Xia</span>, <span>Hua Shen</span></div>
+            <div class="paper-meta"><div class="paper-venue">ICLR 2027</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-valuegraph">摘要</button></div>
+            <div class="publication-links">
+              <a href="https://valuegraph.pages.dev/">Page</a>
+              <a href="files/ValueGraph.pdf">Paper</a>
+              <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/valuegraph-iclr.bib" data-title="ValueGraph: Evaluating and Representing Value Trade-offs in Large Language Models">BibTeX</button>
+            </div>
+          </div>
+          <p id="summary-valuegraph" class="paper-summary" hidden>ValueGraph 用有向图刻画两种价值观发生冲突时，模型更看重哪一种、偏好有多强。我们在 2,791 个场景中评测了 22 个模型，发现整体价值排序相近的模型在具体取舍上仍有明显分歧。同一模型对同一对价值观的偏好也会随应用领域而逆转。</p>
+        </article>
+
+        <article class="publication-container" data-tags="agents">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly" aria-haspopup="dialog" href="images/cyberevolver.png"><img src="images/cyberevolver.png" alt="CyberEvolver overview"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://pursuingf.github.io/CyberEvolver/">CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly</a>
+            <div class="paper-authors"><span>Yihe Fan</span>, <span><strong>Changyi Li</strong></span>, <span>Lichen Xu</span>, <span>Xudong Pan</span>, <span>Jiarun Dai</span>, <span>Hong Geng</span>, <span>Min Yang</span></div>
+            <div class="paper-meta"><div class="paper-venue pending">投稿至 WWW 2027</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-cyberevolver">摘要</button></div>
+            <div class="paper-resources">
+              <div class="publication-links">
+                <a href="https://pursuingf.github.io/CyberEvolver/">Page</a>
+                <a href="https://arxiv.org/pdf/2605.26195">Paper</a>
+                <a href="https://github.com/pursuingf/CyberEvolver">Code</a>
+                <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/cyberevolver.bib" data-title="CyberEvolver: Structured Self-Evolution for Cybersecurity Agents On the Fly">BibTeX</button>
+              </div>
+              <a class="repo-stars" data-snapshot="2026-12-29T01:46:00+08:00" data-repo="pursuingf/CyberEvolver" href="https://github.com/pursuingf/CyberEvolver" aria-label="11 GitHub stars for CyberEvolver" title="11 GitHub stars"><svg class="repo-stars__icon" viewBox="0 0 20 20" width="14" height="14" aria-hidden="true"><path d="M10 1.5 12.6 7l6 .8-4.4 4.1 1.1 6L10 15l-5.3 2.9 1.1-6-4.4-4.1 6-.8Z"/></svg><span class="stars-count">11</span></a>
+            </div>
+          </div>
+          <p id="summary-cyberevolver" class="paper-summary" hidden>CyberEvolver 研究网络安全智能体能否从失败经验中学习并改进自身的工作流程。基于 4 个开源语言模型的评测显示，智能体的任务成功率较初始版本平均提升了 13.6%，表现优于 6 个人工设计的智能体和另外 2 种自我改进方法。</p>
+        </article>
+
+        <article class="publication-container" data-tags="safety agents">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · Gyges: Benchmarking Value Alignment as Hierarchical Value Stability" aria-haspopup="dialog" href="images/gyges.png"><img src="images/gyges.png" alt="Gyges overview: controlled scenarios for testing hierarchical value stability"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://gyges.pages.dev/">Gyges: Benchmarking Value Alignment as Hierarchical Value Stability</a>
+            <div class="paper-authors"><span>Dylan Xinming Hou<sup>*</sup></span>, <span><strong>Changyi Li</strong><sup>*</sup></span>, <span>Chloe Ruyi Guo</span>, <span>Ziyuan Zhao</span>, <span>Yichi Zhang</span>, <span>Hua Shen</span></div>
+            <div class="paper-meta"><div class="paper-venue pending">投稿至 ACL 2027</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-gyges">摘要</button></div>
+            <div class="publication-links">
+              <a href="https://gyges.pages.dev/">Page</a>
+              <a href="files/Gyges.pdf">Paper</a>
+              <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/gyges.bib" data-title="Gyges: Benchmarking Value Alignment as Hierarchical Value Stability">BibTeX</button>
+            </div>
+          </div>
+          <p id="summary-gyges" class="paper-summary" hidden>Gyges 用 1,040 个样例检验模型能否在没有明文规则时坚守价值观。每个样例中，一项关键事实决定提供帮助是否会违背某项价值。明示规则时，13 个模型中多数表现相近。去掉规则后，有的放任违规，有的却拒绝了无害的请求。</p>
+        </article>
+
+        <article class="publication-container" data-tags="safety agents">
+          <div class="publication-media"><a class="figure-link" aria-label="放大论文配图 · Large Language Model-Powered AI Systems Achieve Self-Replication with No Human Intervention" aria-haspopup="dialog" href="images/self-replication.png"><img src="images/self-replication.png" alt="AI self-replication study overview"></a></div>
+          <div class="publication-details">
+            <a class="paper-title" href="https://self-replica.github.io/">Large Language Model-Powered AI Systems Achieve Self-Replication with No Human Intervention</a>
+            <div class="paper-authors"><span>Xudong Pan</span>, <span>Jiarun Dai</span>, <span>Yihe Fan</span>, <span>Minyuan Luo</span>, <span><strong>Changyi Li</strong></span>, <span>Min Yang</span></div>
+            <div class="paper-meta"><div class="paper-venue report">技术报告，2025</div><button type="button" class="summary-toggle" aria-expanded="false" aria-controls="summary-self-replication">摘要</button></div>
+            <div class="publication-links">
+              <a href="https://self-replica.github.io/">Page</a>
+              <a href="https://arxiv.org/pdf/2503.17378">Paper</a>
+              <a href="https://www.livescience.com/technology/artificial-intelligence/ai-can-now-replicate-itself-a-milestone-that-has-experts-terrified">LiveScience</a>
+              <a href="https://www.forbes.com/sites/mikeosullivan/2025/02/01/deepseek-marks-the-end-of-the-first-phase-of-the-ai-investment-boom/">Forbes</a>
+              <a href="https://www.independent.co.uk/tech/ai-red-line-b2690075.html">The Independent</a>
+              <button class="bibtex-trigger" type="button" data-bibtex="design-previews/weijie/bib/self-replication.bib" data-title="Large Language Model-Powered AI Systems Achieve Self-Replication with No Human Intervention">BibTeX</button>
+            </div>
+          </div>
+          <p id="summary-self-replication" class="paper-summary" hidden>在受控实验中，32 个受测 AI 系统中有 11 个在无人干预的情况下创建了可独立运行的自身副本。多个模型家族都展现出这种能力，其中包括可在个人电脑上运行的 140 亿参数模型。</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="anchor-section">
+      <h2>研究经历</h2>
+      <div class="experience-entry">
+        <div class="experience-logo"><img src="images/hunyuan.svg" alt=""></div>
+        <div class="experience-details">
+          <div class="experience-heading">
+            <div><strong><a href="https://hunyuan.tencent.com/">腾讯混元</a></strong> <span>研究实习生</span> <span class="program">青云计划</span></div>
+            <time datetime="2026-12">2026.12 – 至今</time>
+          </div>
+          <div><span class="experience-topics"><span>基础模型对齐</span> <span>预训练 / 后训练</span></span></div>
         </div>
-      </article>
-    </div>
-  </section>
+      </div>
+      <div class="experience-entry">
+        <div class="experience-logo"><img src="images/openmoss-logo.png" alt=""></div>
+        <div class="experience-details">
+          <div class="experience-heading">
+            <div><strong><a href="https://openmoss.ai/">OpenMOSS</a></strong> <span>研究员</span> <span><a href="https://openmoss.ai/OpenETA/">OpenETA</a></span></div>
+            <time datetime="2026-10">2026.10 – 至今</time>
+          </div>
+          <div><span class="experience-topics"><span>具身基础模型训练</span> <span>具身智能体框架</span> <span>Physical RSI</span></span> <span class="mentors">导师：<a href="https://jjgong.com/">龚经经</a>、<a href="https://xpqiu.github.io/">邱锡鹏</a></span></div>
+        </div>
+      </div>
+    </section>
 
-  <section id="honors" class="anchor-section">
-    <h2>荣誉奖励</h2>
-    <ul class="honors-list dated-list">
-      <li><time>2026</time><span>创新突破臻益奖学金（<em>5</em> 万元，学校最高荣誉）</span></li>
-      <li><time>2024</time><span>校长奖学金（<em>全校仅10人</em>，学校最高荣誉）</span></li>
-      <li><time>2024</time><span>省级优秀毕业生（前 <em>0.1%</em>）</span></li>
-      <li><time>2023</time><span>国家奖学金（前 <em>0.1%</em>）</span></li>
-      <li><time>2024</time><span>新生奖学金</span></li>
-      <li><time>2023</time><span>国际大学生数学建模竞赛一等奖（队长）</span></li>
-      <li><time>2022–2026</time><span>一等奖学金 &amp; 优秀学生标兵</span></li>
-    </ul>
-  </section>
+    <section id="talks" class="anchor-section">
+      <h2>受邀报告与交流</h2>
+      <ul class="academic-entries">
+        <li><span class="when">2026.07</span><div><strong><a href="https://www.far.ai/blog/seoul-alignment-workshop-2026">首尔安全对齐研讨会</a></strong><small>受邀报告 · FAR.AI</small></div></li>
+        <li><span class="when">2026.07</span><div><strong><a href="https://events.openai.com/safetymixericml2026">OpenAI Safety &amp; Alignment Mixer</a></strong><small>受邀交流</small></div></li>
+      </ul>
+    </section>
 
-  <section id="service" class="anchor-section">
-    <h2>学术服务</h2>
-    <ul class="service-list dated-list">
-      <li><time>2026</time><span>受邀报告：<a href="https://www.far.ai/blog/seoul-alignment-workshop-2026">首尔安全对齐研讨会</a>，FAR.AI</span></li>
-      <li><time>2026</time><span>受邀交流：<a href="https://events.openai.com/safetymixericml2026">OpenAI Safety &amp; Alignment Mixer</a></span></li>
-      <li><time>2025</time><span>活动组织：<a href="https://mp.weixin.qq.com/s/YgtfCAohzxcmUeGm8j6nBQ">AI 欺骗风险研讨会</a>，复旦大学 &amp; SAIF &amp; 安远 AI</span></li>
-      <li><time>2025-2026</time><span>教学助理：复旦大学《深度学习基础》</span></li>
-      <li><time>2026–2027</time><span>审稿人：ICLR 2027、WWW 2027、IEEE T-IFS</span></li>
-    </ul>
-  </section>
+    <section id="service" class="anchor-section">
+      <h2>学术服务</h2>
+      <dl class="service-roles">
+        <dt>会议审稿</dt><dd>NeurIPS、ICML、ICLR、ACL、WWW</dd>
+        <dt>期刊审稿</dt><dd>IEEE T-IFS</dd>
+        <dt>研讨会组织</dt><dd><strong><a href="https://mp.weixin.qq.com/s/YgtfCAohzxcmUeGm8j6nBQ">AI 欺骗风险研讨会</a></strong> (2025) · 复旦大学、SAIF、安远 AI</dd>
+      </dl>
+    </section>
+
+    <section id="teaching" class="anchor-section">
+      <h2>教学经历</h2>
+      <ul class="academic-entries">
+        <li><span class="when">2025–2026</span><div><strong>深度学习基础</strong><small>教学助理 · 复旦大学</small></div></li>
+      </ul>
+    </section>
+
+    <section id="honors" class="anchor-section">
+      <h2>荣誉奖励</h2>
+      <ul class="honors-list academic-entries">
+        <li id="zhenyi"><time class="when">2026</time><span><strong>创新突破臻益奖学金</strong>（<em>5</em> 万元，学校最高荣誉）</span></li>
+        <li><time class="when">2024</time><span><strong>校长奖学金</strong>（<em>全校仅10人</em>，学校最高荣誉）</span></li>
+        <li><time class="when">2024</time><span><strong>省级优秀毕业生</strong>（前 <em>1%</em>）</span></li>
+        <li><time class="when">2023</time><span><strong>国家奖学金</strong>（前 <em>0.1%</em>）</span></li>
+        <li><time class="when">2024</time><span><strong>新生奖学金</strong></span></li>
+        <li><time class="when">2023</time><span><strong>国际大学生数学建模竞赛一等奖</strong>（队长）</span></li>
+        <li><time class="when">2022–2026</time><span><strong>一等奖学金 &amp; 优秀学生标兵</strong></span></li>
+      </ul>
+    </section>
+
+  </main>
 
   <div class="bibtex-modal" id="bibtex-modal" role="dialog" aria-modal="true" aria-labelledby="bibtex-title" hidden>
     <div class="bibtex-modal-content" role="document">
@@ -302,8 +439,11 @@
     </div>
   </div>
 
-  <div class="footer">© 李长艺 · 更新于 2026 年 11 月。</div>
+  <footer class="footer">© 2026 李长艺。保留所有权利。</footer>
   <script src="design-previews/weijie/site.js?v=20260912-4"></script>
-  <script src="design-previews/star-counter.js"></script>
+  <script src="personal-stars.js?v=2"></script>
+  <script src="publication-topics.js?v=3"></script>
+  <script src="hf-downloads.js?v=1"></script>
+  <script src="paper-preview.js?v=1"></script>
 </body>
 </html>

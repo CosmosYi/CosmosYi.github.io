@@ -1,0 +1,55 @@
+/* Both English About paragraphs already share the mobile size in profile.css. */
+.biography p:last-of-type {color:var(--body)}
+/* Keep natural word spacing around full names, which wrap as a unit. */
+.biography:lang(en) p:first-of-type {text-align:start;text-wrap:pretty}
+.biography:lang(en) p:first-of-type a:nth-of-type(n+3) {white-space:nowrap}
+.experience-details .mentors {display:block;margin-top:2px}
+.experience-details .mentors a {font-weight:550}
+.experience-heading > div,.experience-topics {
+  display:flex;flex-wrap:wrap;align-items:baseline;column-gap:1em;overflow:clip;text-align:start;
+}
+.experience-heading > div > span,.experience-topics > span {position:relative;text-wrap:balance}
+.experience-heading > div > span {white-space:nowrap;font-weight:400}
+/* Clip separators at the start of a wrapped row. */
+.experience-heading > div > span::before,.experience-topics > span + span::before {
+  content:"·";position:absolute;right:100%;width:1em;text-align:center;text-align-last:center;
+}
+@media (min-width: 641px) {
+  .biography:lang(en) p { font-size: 16px; }
+}
+
+/* Keep plain resource labels directly clickable, including long resource rows. */
+#research .direction dt a::after,
+#publications .publication-links > :is(a,button)::before {content:none}
+#publications .publication-links {column-gap:15px}
+/* Flow the links into the available space, keeping both counts together at the end. */
+.paper-resources:has(.paper-metrics) {
+  display:flex; flex-wrap:wrap; align-items:center; gap:5px 15px;
+}
+.paper-resources:has(.paper-metrics) .publication-links {display:contents}
+.paper-metrics {display:flex;align-items:center;gap:6px;margin-inline-start:auto}
+.hf-downloads {
+  display:inline-flex;align-items:center;gap:4px;padding:1px 9px 1px 7px;
+  border:1px solid var(--line);border-radius:12px;white-space:nowrap;
+  font-size:12px;line-height:1.65;font-weight:600;font-variant-numeric:tabular-nums;
+  background:var(--sheet);color:#526174;
+}
+.hf-icon {font-size:13px;line-height:1}
+[data-theme=dark] .hf-downloads {color:var(--body);border-color:#46515e;background:transparent}
+.paper-metrics .hf-downloads:is(:hover,:focus-visible) {color:var(--blue);border-color:currentColor;text-decoration:none}
+@media(max-width:850px) {
+  .paper-resources:has(.paper-metrics) {column-gap:12px}
+}
+.paper-summary .personal-contribution {display:block;margin-top:.35em}
+.direction dt a:is(:hover,:focus-visible) {color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.service-roles dd strong a {font-weight:700}
+.research-intro {font-size:16px;line-height:1.7;margin:0 0 16px;text-wrap:pretty}
+.research-intro strong {display:block;font-weight:600;margin-bottom:3px}
+.research-intro:lang(zh-CN) {line-height:1.8}
+@media(min-width:641px) {
+  .research-intro {text-align:justify;text-align-last:start}
+}
+@media(max-width:640px) {
+  .research-intro {font-size:14.5px;margin-bottom:12px}
+  .research-intro strong {font-size:15px}
+}

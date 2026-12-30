@@ -1,0 +1,13 @@
+html:has(dialog.figure-viewer[open]) {overflow:hidden}
+dialog.figure-viewer{margin:auto;box-sizing:border-box;background:white;color:#182438;padding:0;width:fit-content;max-width:95vw;max-height:93dvh;overflow:hidden;border:0;border-radius:12px;box-shadow:0 20px 90px #00112b4d}
+dialog.figure-viewer::backdrop{background:rgba(9,17,31,.68);backdrop-filter:blur(3px)}
+.figure-viewer .figure-tools{display:flex;align-items:center;gap:15px;padding:10px 15px 10px 20px;border-bottom:1px solid #e4e9ef;font:500 15px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+.figure-viewer .figure-name{margin:0 auto 0 0;max-width:65ch;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-align:left}
+.figure-tools button{border:0;background:transparent;border-radius:6px;color:#223a57;cursor:pointer;padding:5px 9px;font:500 14px/1.5 -apple-system,BlinkMacSystemFont,sans-serif;white-space:nowrap}
+.figure-tools button:hover{background:#edf3fa}
+.figure-tools button:focus-visible{outline:2px solid #2a58a0;outline-offset:1px}
+.figure-tools button.figure-close{font-size:24px;line-height:1}
+.figure-viewer .figure-stage{display:grid;place-items:safe center;overflow:auto;overscroll-behavior:contain;max-height:calc(93dvh - 78px);max-width:95vw;padding:12px;box-sizing:border-box}
+.figure-viewer .figure-stage img{width:auto;height:auto;max-width:min(90vw,1450px);max-height:calc(93dvh - 110px);object-fit:contain;display:block;cursor:zoom-in}
+.figure-viewer.is-zoomed .figure-stage img{max-width:none;max-height:none;cursor:zoom-out}
+@media(max-width:620px){.figure-viewer .figure-tools{font-size:13px;gap:4px;padding:8px 5px 8px 12px}.figure-viewer .figure-stage{padding:6px}.figure-tools button{padding:7px}}
