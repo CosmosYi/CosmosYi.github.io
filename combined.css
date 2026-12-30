@@ -43,13 +43,14 @@
 .paper-summary .personal-contribution {display:block;margin-top:.35em}
 .direction dt a:is(:hover,:focus-visible) {color:var(--blue);text-decoration:underline;text-underline-offset:4px}
 .service-roles dd strong a {font-weight:700}
-.research-intro {font-size:16px;line-height:1.7;margin:0 0 16px;text-wrap:pretty}
+.direction .training-term {white-space:nowrap}
+.research-intro {font-size:16px;line-height:1.7;margin:0 0 20px;text-wrap:pretty}
 .research-intro strong {display:block;font-weight:600;margin-bottom:3px}
 .research-intro:lang(zh-CN) {line-height:1.8}
 @media(min-width:641px) {
   .research-intro {text-align:justify;text-align-last:start}
 }
 @media(max-width:640px) {
-  .research-intro {font-size:14.5px;margin-bottom:12px}
+  .research-intro {font-size:14.5px;margin-bottom:16px}
   .research-intro strong {font-size:15px}
 }
