@@ -2,13 +2,15 @@
 
 [Academic homepage](https://cosmosyi.github.io/) · [中文主页](https://cosmosyi.github.io/zh.html)
 
-## Please respect the original work
+Thanks for stopping by! You’re welcome to share a link to my homepage and cite my research.
 
-You’re welcome to link to this site and cite the research. Please ask [Changyi Li](mailto:changyi.li.0610@gmail.com) for permission before copying the site’s original design, code, or text, or using it as a template. Please do not present this work as your own.
+If you’d like to use this site as a template or reuse my design, code, or writing, please [ask me first](mailto:changyi.li.0610@gmail.com). I’d love to hear what you have in mind.
 
-## 请尊重原创
+谢谢你来看我的主页！欢迎分享主页链接，也欢迎引用我的研究。
 
-欢迎分享主页链接、引用研究成果。如需复制本站的原创设计、代码或文字，或将本站用作模板，请事先征得[李长艺](mailto:changyi.li.0610@gmail.com)的许可。请勿将本站的设计或内容当作自己的原创作品发布。
+如果你想用我的主页做模板，或是借用其中的设计、代码或文字，麻烦先[发封邮件问我一声](mailto:changyi.li.0610@gmail.com)。我也很想听听你的想法。
+
+---
 
 Third-party materials, including fonts, logos, and publications, retain their respective licenses and terms.
 
