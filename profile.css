@@ -66,7 +66,7 @@ main {padding-top:42px}
 .profile-icons .profile-icon:hover {color:var(--blue);text-decoration:none}
 .profile-icon:hover span {border-color:currentColor}
 .profile-icons .profile-icon svg {width:14px;height:14px;fill:currentColor;color:#444950}
-.profile-icons .profile-icon:nth-last-child(-n+2) svg {fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round}
+.profile-icons .profile-icon:is([href^="mailto:"], [href$=".pdf"]) svg {fill:none;stroke:currentColor;stroke-width:1.55;stroke-linejoin:round}
 .profile-header .motto{color:#606976;font:italic 14px/1.55 Georgia,"Songti SC",serif;margin:0;text-wrap:balance;max-width:none}
 .profile-header:lang(zh-CN) .motto{font-size:14px}
 .profile-header:lang(en) .motto span,.profile-header:lang(zh-CN) .motto span {display:inline;white-space:normal}
@@ -210,7 +210,7 @@ h2:lang(zh-CN) {font-size:23px;font-weight:700}
  .profile-icons .profile-icon:nth-child(-n+5) svg{width:21px;height:21px}
  .profile-icons .profile-icon:nth-child(-n+5) span,.profile-icons .profile-icon:nth-child(-n+5)::after{display:none}
  .profile-icons .profile-icon:nth-child(-n+5):not(:last-child){margin-right:clamp(7px,3vw,14px)}
- .profile-icons .profile-icon:nth-last-child(-n+2){font-size:13px}
+ .profile-icons .profile-icon:is([href^="mailto:"], [href$=".pdf"]){font-size:13px}
 }
 @media(max-width:395px){
  .nav-container,.page-links{gap:11px}
